@@ -1,0 +1,37 @@
+# Empire Development Fellowship: page mockup
+
+Redesign mockup of https://www.seemombuild.com/empire-development-fellowship/ for review. Not the live page.
+
+Preview: https://rosevillanuevadev.github.io/fellowship-page-mockup/
+
+Uses the page's current content, prices, and dates, in the site's brand (Mom the Builder green, Merriweather and Poppins).
+
+## What changed, and why
+
+For people deciding whether to apply:
+- Dates, the deadline, the format, and the price now sit at the top. Before, they were spread down the page.
+- "Apply now" appears in the header, the hero, under each payment option, after the steps, and at the end. On phones it stays pinned to the bottom of the screen.
+- "Free to apply. You pay only if you're accepted." removes the biggest worry before someone clicks Apply.
+- Tuition is shown as two side-by-side choices: pay in full ($2,197, save $300) or the payment plan ($300 deposit, then 3 payments of $733). The shared benefits are listed once below them.
+- A "From land to livable" path shows what the fellowship covers at a glance.
+- A short FAQ answers the common questions (dates, cost, deposit, experience, format, contact).
+- The instructor section has a spot for Camille's photo.
+
+For search:
+- A title and meta description that use the words people search for (real estate development, land, zoning, permitting, construction).
+- A social preview (what shows when the link is shared on Facebook, LinkedIn, or in a text).
+- Structured data that tells Google this is an 8-week online program, with its start date, application deadline, tuition, and FAQ.
+- One H1, with clear section headings below it.
+
+## Moving it into WordPress
+
+- Remove the `noindex` line at the top of `index.html`. It's only there so this preview never competes with the real page in Google.
+- Remove the "Mockup for review" ribbon.
+- The title, description, and social preview go in the page's SEO settings. The structured data goes in a Custom HTML block or the theme header.
+
+## Open items
+
+- Camille's headshot for the instructor section.
+- A social preview image (1200 x 630). The logo is the placeholder.
+- The application form says the fellowship is "designed for women." The page doesn't say that. Worth deciding which is right, since it changes who the page is written for.
+- seemombuild.com/fellowship shows "page not found." A redirect to this page would help anyone typing the short link.
