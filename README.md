@@ -15,7 +15,7 @@ For people deciding whether to apply:
 - Tuition is shown as two side-by-side choices: pay in full ($2,197, save $300) or the payment plan ($300 deposit, then 3 payments of $733). The shared benefits are listed once below them.
 - A "From land to livable" path shows what the fellowship covers at a glance.
 - A short FAQ answers the common questions (dates, cost, deposit, experience, format, contact).
-- The instructor section has a spot for Camille's photo.
+- The instructor section shows Camille's photo (the workshop photo from the seemombuild.com homepage).
 
 For search:
 - A title and meta description that use the words people search for (real estate development, land, zoning, permitting, construction).
@@ -31,7 +31,6 @@ For search:
 
 ## Open items
 
-- Camille's headshot for the instructor section.
 - A social preview image (1200 x 630). The logo is the placeholder.
 - The application form says the fellowship is "designed for women." The page doesn't say that. Worth deciding which is right, since it changes who the page is written for.
 - seemombuild.com/fellowship shows "page not found." A redirect to this page would help anyone typing the short link.
