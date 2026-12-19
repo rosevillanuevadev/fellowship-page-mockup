@@ -16,7 +16,7 @@ For people deciding whether to apply:
 - A "From land to livable" path shows what the fellowship covers at a glance.
 - A short FAQ answers the common questions (dates, cost, deposit, experience, format, contact).
 - The site's main menu (Home, Become, Build, Beyond, Lock In) sits in the footer, so the top of the page stays focused on applying.
-- The instructor section shows Camille's photo (the workshop photo from the seemombuild.com homepage).
+- The instructor section shows Camille's photo (the garden photo already on the seemombuild.com homepage, DSC_2828, so it's in the WordPress media library).
 
 For search:
 - A title and meta description that use the words people search for (real estate development, land, zoning, permitting, construction).
