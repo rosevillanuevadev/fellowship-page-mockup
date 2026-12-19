@@ -26,9 +26,21 @@ For search:
 
 ## Moving it into WordPress
 
-- Remove the `noindex` line at the top of `index.html`. It's only there so this preview never competes with the real page in Google.
-- Remove the "Mockup for review" ribbon.
-- The title, description, and social preview go in the page's SEO settings. The structured data goes in a Custom HTML block or the theme header.
+`wordpress-code-editor.html` is the WordPress version: one Custom HTML block, ready for the page's Code editor. It leaves out the mockup's top bar, footer menu, ribbon, and `noindex`, since the site's own header and footer already show on the page.
+
+1. Pages > Empire Development Fellowship > Edit.
+2. Options (three dots, top right) > Code editor.
+3. Select everything, delete it, and paste the whole file.
+4. Exit the code editor and Save. The old version stays in Revisions if it's ever needed.
+
+Notes:
+- Paste it while signed in as an administrator. Other roles can have the styles and the structured data stripped out on save.
+- The block hides the template's page title on this page only, so the hero title is the one H1.
+- It stretches itself to full width inside the theme's 800px content column.
+- Text edits happen in the code. Rebuilding it in native blocks would make it editable visually, but less exact.
+- The page title, meta description, and social preview can't go in page content. They need an SEO plugin (none is installed now):
+  - Title: Empire Development Fellowship | Learn Real Estate Development
+  - Description: 8-week live virtual fellowship led by Camille Allen, Mom the Builder®. Learn land, zoning, permitting, and construction. Founding Cohort starts March 2027.
 
 ## Open items
 
