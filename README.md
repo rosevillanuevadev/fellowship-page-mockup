@@ -15,6 +15,7 @@ For people deciding whether to apply:
 - Tuition is shown as two side-by-side choices: pay in full ($2,197, save $300) or the payment plan ($300 deposit, then 3 payments of $733). The shared benefits are listed once below them.
 - A "From land to livable" path shows what the fellowship covers at a glance.
 - A short FAQ answers the common questions (dates, cost, deposit, experience, format, contact).
+- The site's main menu (Home, Become, Build, Beyond, Lock In) sits in the footer, so the top of the page stays focused on applying.
 - The instructor section shows Camille's photo (the workshop photo from the seemombuild.com homepage).
 
 For search:

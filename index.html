@@ -314,8 +314,15 @@
   .final .contact { margin-top: 22px; font-size: .95rem; color: #cfd9cc; }
   .final .contact a { color: #fff; }
 
-  footer { background: #142914; color: #aebcab; font-size: .85rem; padding: 22px 0 90px; text-align: center; }
-  @media (min-width: 761px) { footer { padding-bottom: 22px; } }
+  footer { background: #142914; color: #aebcab; font-size: .85rem; padding: 34px 0 96px; text-align: center; }
+  @media (min-width: 761px) { footer { padding-bottom: 34px; } }
+  .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 30px; margin-bottom: 16px; }
+  .footer-nav a {
+    color: #fff; text-decoration: none; font-weight: 600; font-size: .85rem;
+    letter-spacing: .1em; text-transform: uppercase; padding: 4px 0;
+  }
+  .footer-nav a:hover { color: var(--orange-on-dark); }
+  footer p { margin: 0; }
 
   /* Mobile sticky apply bar */
   .sticky-apply {
@@ -605,7 +612,16 @@
 </main>
 
 <footer>
-  <div class="wrap">Mom the Builder® &middot; Build Estate School &middot; Empire Development Fellowship</div>
+  <div class="wrap">
+    <nav class="footer-nav" aria-label="Mom the Builder site menu">
+      <a href="https://www.seemombuild.com">Home</a>
+      <a href="https://www.seemombuild.com/the-developer-incubator/">Become</a>
+      <a href="https://www.seemombuild.com/the-empire-ecosystem/">Build</a>
+      <a href="https://www.seemombuild.com/beyond-the-build/">Beyond</a>
+      <a href="https://immoqpkaw3.zite.so">Lock In</a>
+    </nav>
+    <p>Mom the Builder® &middot; Build Estate School &middot; Empire Development Fellowship</p>
+  </div>
 </footer>
 
 <div class="sticky-apply" role="region" aria-label="Apply">
