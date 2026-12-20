@@ -33,6 +33,11 @@ For search:
 3. Select everything, delete it, and paste the whole file.
 4. Exit the code editor and Save.
 
+Using the Custom HTML block's tabs instead:
+- HTML tab: `wp-tab-html.html` (the page, plus the Google data at the bottom, which is data, not code to run)
+- CSS tab: `wp-tab-css.css`
+- JS tab: leave empty
+
 Notes:
 - Paste it while signed in as an administrator. Other roles can have the styles and the structured data stripped out on save.
 - The page shows the template, not the page's own content, so text edits happen in the template.
