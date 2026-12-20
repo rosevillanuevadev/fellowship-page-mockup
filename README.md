@@ -26,17 +26,18 @@ For search:
 
 ## Moving it into WordPress
 
-`wordpress-code-editor.html` is the WordPress version: one Custom HTML block, ready for the page's Code editor. It leaves out the mockup's top bar, footer menu, ribbon, and `noindex`, since the site's own header and footer already show on the page.
+`wordpress-code-editor.html` is the WordPress version: one Custom HTML block for a page-specific template in the Site Editor. It's the whole page, slim header and footer menu included, without the mockup ribbon and `noindex`. The template holds nothing else (no theme header, title, or footer block).
 
-1. Pages > Empire Development Fellowship > Edit.
+1. Site Editor > Templates > the template for this page.
 2. Options (three dots, top right) > Code editor.
 3. Select everything, delete it, and paste the whole file.
-4. Exit the code editor and Save. The old version stays in Revisions if it's ever needed.
+4. Exit the code editor and Save.
 
 Notes:
 - Paste it while signed in as an administrator. Other roles can have the styles and the structured data stripped out on save.
-- The block hides the template's page title on this page only, so the hero title is the one H1.
-- It stretches itself to full width inside the theme's 800px content column.
+- The page shows the template, not the page's own content, so text edits happen in the template.
+- The fonts load from Google Fonts, because the theme's own font files don't load (broken path in the theme).
+- The footer menu links are typed in. If the site menu changes, update them here too.
 - Text edits happen in the code. Rebuilding it in native blocks would make it editable visually, but less exact.
 - The page title, meta description, and social preview can't go in page content. They need an SEO plugin (none is installed now):
   - Title: Empire Development Fellowship | Learn Real Estate Development

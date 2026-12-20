@@ -5,11 +5,10 @@
 
 /* Empire Development Fellowship page. Everything is scoped to .edf so the rest of the site is untouched. */
 
-/* This page only: the template's page title is replaced by the hero title below. */
+/* This page only: if a page title block is ever added, the hero title stays the only one. */
 .wp-block-post-title { display: none; }
 /* Stops a sideways scrollbar from the full-width sections. */
 .wp-site-blocks { overflow-x: clip; }
-@media (max-width: 760px) { body { padding-bottom: 72px; } }
 
 .edf {
   --green: #366d35; --green-deep: #1f3d1f; --green-soft: #e8efe5;
@@ -46,6 +45,24 @@
 .edf .btn-light { background: #fff; color: var(--green-deep); }
 .edf .btn-light:hover { color: var(--green-deep); }
 .edf .btn:focus-visible { outline: 3px solid var(--orange-bright); outline-offset: 3px; }
+
+.edf .site-header { position: sticky; top: var(--wp-admin--admin-bar--height, 0px); z-index: 20; background: rgba(250, 247, 242, .94); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+@media (max-width: 600px) { .edf .site-header { top: 0; } }
+.edf .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 0; }
+.edf .logo img { height: 44px; width: auto; }
+.edf .site-nav { display: flex; align-items: center; gap: 26px; font-size: .92rem; font-weight: 500; }
+.edf .site-nav a { text-decoration: none; color: var(--ink); }
+.edf .site-nav a:hover { color: var(--green); }
+.edf .site-nav .btn { padding: 10px 18px; font-size: .9rem; color: #fff; }
+@media (max-width: 820px) { .edf .site-nav .nav-link { display: none; } }
+.edf section[id] { scroll-margin-top: 80px; }
+
+.edf .site-footer { background: #142914; color: #aebcab; font-size: .85rem; padding: 34px 0 96px; text-align: center; }
+@media (min-width: 761px) { .edf .site-footer { padding-bottom: 34px; } }
+.edf .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 30px; margin-bottom: 16px; }
+.edf .footer-nav a { color: #fff; text-decoration: none; font-weight: 600; font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; padding: 4px 0; }
+.edf .footer-nav a:hover { color: var(--orange-on-dark); }
+.edf .site-footer p { margin: 0; }
 
 .edf .hero { padding-top: clamp(40px, 6vw, 72px); background: var(--cream); position: relative; }
 .edf .hero::before { content: ""; position: absolute; inset: 0; pointer-events: none;
@@ -160,6 +177,22 @@
 </style>
 
 <div class="edf">
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="https://www.seemombuild.com/" aria-label="Mom the Builder home">
+        <img src="https://www.seemombuild.com/wp-content/uploads/2025/08/Primary_Green_MTB-1-1024x461.png" alt="Mom the Builder" width="98" height="44">
+      </a>
+      <nav class="site-nav" aria-label="Page sections">
+        <a class="nav-link" href="#learn">What you'll learn</a>
+        <a class="nav-link" href="#tuition">Tuition</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="https://5wdsmeklg7.zite.so">Apply by Feb 10</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
 
   <section class="hero" aria-labelledby="edf-hero-title">
     <div class="wrap">
@@ -405,6 +438,21 @@
       <p class="contact">Questions? Email <a href="mailto:fellowship@buildestateschool.com">fellowship@buildestateschool.com</a></p>
     </div>
   </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Mom the Builder site menu">
+        <a href="https://www.seemombuild.com">Home</a>
+        <a href="https://www.seemombuild.com/the-developer-incubator/">Become</a>
+        <a href="https://www.seemombuild.com/the-empire-ecosystem/">Build</a>
+        <a href="https://www.seemombuild.com/beyond-the-build/">Beyond</a>
+        <a href="https://immoqpkaw3.zite.so">Lock In</a>
+      </nav>
+      <p>Mom the Builder® &middot; Build Estate School &middot; Empire Development Fellowship</p>
+    </div>
+  </footer>
 
   <div class="sticky-apply" role="region" aria-label="Apply">
     <span><strong>Apply by Feb 10, 2027</strong><br>Free to apply</span>
